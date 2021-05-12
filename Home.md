@@ -6,7 +6,7 @@
 
 - [최신 샘플 프로젝트 다운로드](https://github.com/bidmad/Bidmad-Android/archive/master.zip)
 
-1. [SDK 세팅](#1.-SDK-세팅)
+1. [SDK 세팅](#1._SDK_세팅)
 
 ## 시작하기
 ### 1. SDK 세팅
